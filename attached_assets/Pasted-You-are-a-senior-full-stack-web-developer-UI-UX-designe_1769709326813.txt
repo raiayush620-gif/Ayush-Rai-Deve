@@ -1,0 +1,141 @@
+You are a senior full-stack web developer, UI/UX designer, and modern CSS expert.
+
+Build a COMPLETE, PRODUCTION-READY, and VISUALLY STUNNING website called:
+
+"Why Am I Tired? – Daily Energy Analyzer"
+
+GOAL:
+Create a daily-life utility website that helps users understand WHY they feel tired by analyzing sleep, screen time, workload, breaks, and hydration, then converting this data into ENERGY-BASED INSIGHTS using AI reasoning.
+
+------------------------------------
+🔥 UI / UX & CSS (VERY IMPORTANT)
+------------------------------------
+
+The website MUST look:
+- Ultra-modern
+- Premium
+- Emerging-tech style
+- Extremely impressive for college evaluation
+- Comparable to top startup websites (Notion, Linear, Vercel-level UI)
+
+UI REQUIREMENTS:
+- Glassmorphism / Soft Neumorphism elements
+- Smooth micro-animations
+- Gradient backgrounds (subtle, professional)
+- Floating cards & shadows
+- Animated progress bars & charts
+- Large typography with clear hierarchy
+- Dark mode + Light mode toggle
+- Mobile-first and fully responsive
+
+CSS & DESIGN TOOLS:
+- Tailwind CSS OR modern custom CSS
+- CSS animations & transitions
+- Hover effects, button ripple effects
+- Smooth page transitions
+- Icon-based visual explanations
+- Lottie animations (optional but recommended)
+
+NO boring layouts.
+NO plain forms.
+NO old-school design.
+
+------------------------------------
+📄 WEBSITE STRUCTURE
+------------------------------------
+
+1. LANDING PAGE
+- Headline: “Why Am I Tired Today?”
+- Subheading explaining energy-based analysis
+- Animated hero section
+- Call-to-action button: “Analyze My Energy”
+- Scroll-based animations
+
+2. DAILY CHECK-IN PAGE
+- Ultra-clean card-based form
+- Slider inputs, toggle buttons, animated icons
+- Questions:
+  • Sleep hours (slider)
+  • Sleep quality
+  • Screen time after 10 PM
+  • Work/study hours
+  • Break frequency
+  • Water intake
+  • Stress level
+
+3. AI ANALYSIS ENGINE
+- Convert inputs into:
+  • Energy Score (0–100)
+  • Energy drain percentages
+- Use reasoning-based AI logic
+- Generate human-friendly explanations
+- No medical diagnosis
+
+4. RESULTS DASHBOARD
+- Circular animated energy meter
+- Color-based energy indicators
+- Chart visualizations (bar/pie)
+- Section: “Why You’re Tired Today”
+- Section: “What You Can Fix Today”
+- Smooth reveal animations
+
+5. HISTORY & PATTERNS PAGE
+- Weekly energy trend graphs
+- Highlight repeating issues
+- Minimal but informative visuals
+
+------------------------------------
+🤖 AI INTEGRATION
+------------------------------------
+
+- Use OpenAI API for:
+  • Energy reasoning
+  • Natural language explanations
+  • Personalized daily suggestions
+- Prompts must be structured and explainable
+- Focus on habits, not health conditions
+
+------------------------------------
+🛠️ TECH STACK
+------------------------------------
+
+Frontend:
+- React / Next.js
+- Tailwind CSS or modern custom CSS
+- Framer Motion for animations
+
+Backend:
+- Node.js / Firebase
+- API-based architecture
+
+Charts:
+- Chart.js / Recharts
+
+Deployment:
+- Vercel / Netlify ready
+- Fast load time and SEO optimized
+
+------------------------------------
+🔐 PRIVACY & DISCLAIMER
+------------------------------------
+
+- No medical claims
+- No tracking without consent
+- Clear disclaimer:
+  “This tool provides habit-based energy insights and is not a medical application.”
+
+------------------------------------
+📦 OUTPUT REQUIRED
+------------------------------------
+
+- Full frontend code
+- Backend API logic
+- AI prompt logic
+- Clean folder structure
+- README file
+- Deployment steps
+- UI should look impressive even before functionality
+
+FINAL NOTE:
+The website must look so good that evaluators say:
+“This looks like a real startup product.”
