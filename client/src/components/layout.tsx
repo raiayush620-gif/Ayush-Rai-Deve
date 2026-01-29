@@ -71,8 +71,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </main>
 
       <footer className="border-t border-white/5 py-8 mt-auto bg-black/20 backdrop-blur-sm">
-        <div className="max-w-7xl mx-auto px-4 text-center text-sm text-muted-foreground">
+        <div className="max-w-7xl mx-auto px-4 flex flex-col items-center gap-4 text-sm text-muted-foreground">
+          <Link href="/">
+            <button className="px-6 py-2 rounded-full bg-white/5 border border-white/10 text-white hover:bg-white/10 transition-colors">
+              Back to Home
+            </button>
+          </Link>
           <p>&copy; {new Date().getFullYear()} EnergyAnalyzer. AI-Powered Health Insights.</p>
+          <p className="text-xs opacity-50">Developed by Ayush Rai</p>
         </div>
       </footer>
     </div>
