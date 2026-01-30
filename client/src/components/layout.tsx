@@ -43,16 +43,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div className="flex items-center gap-4">
-            {user ? (
-              <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/5">
-                <UserIcon className="w-4 h-4 text-muted-foreground" />
-                <span className="text-sm font-medium">{user.username || "User"}</span>
-              </div>
-            ) : (
-              <Link href="/analyze" className="text-sm font-medium text-muted-foreground hover:text-white transition-colors">
-                Sign In
-              </Link>
-            )}
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/5">
+              <UserIcon className="w-4 h-4 text-muted-foreground" />
+              <span className="text-sm font-medium">Guest User</span>
+            </div>
           </div>
         </div>
       </header>

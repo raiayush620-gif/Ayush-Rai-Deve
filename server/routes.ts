@@ -11,40 +11,18 @@ const openai = new OpenAI({
   baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL 
 });
 
-// Mock auth middleware (replace with real auth integration later)
-// For now, if no user exists, we create a default one or error out.
+// Mock auth middleware - updated to always provide a "global" user
 const requireAuth = async (req: any, res: any, next: any) => {
-  // TODO: Integrate with Replit Auth
-  // For MVP/Demo without full auth setup, we'll mock a user if not present
-  // or use a hardcoded ID if running locally.
-  
-  // Checking for Replit Auth headers
-  const userIdStr = req.headers['x-replit-user-id'];
-  const username = req.headers['x-replit-user-name'];
-
-  if (username) {
-    let user = await storage.getUserByUsername(username as string);
-    if (!user) {
-      user = await storage.createUser({ 
-        username: username as string, 
-        email: `${username}@replit.com` 
-      });
-    }
-    req.user = user;
-    return next();
+  // For simplicity and to bypass login issues, we'll use a single global user
+  let user = await storage.getUserByUsername('global_user');
+  if (!user) {
+    user = await storage.createUser({ 
+      username: 'global_user', 
+      email: 'global@energyanalyzer.com' 
+    });
   }
-
-  // Fallback for dev without Replit Auth headers (creating a 'guest' user)
-  if (process.env.NODE_ENV !== 'production') {
-    let user = await storage.getUserByUsername('guest');
-    if (!user) {
-      user = await storage.createUser({ username: 'guest', email: 'guest@example.com' });
-    }
-    req.user = user;
-    return next();
-  }
-
-  res.status(401).json({ message: "Unauthorized" });
+  req.user = user;
+  return next();
 };
 
 export async function registerRoutes(
